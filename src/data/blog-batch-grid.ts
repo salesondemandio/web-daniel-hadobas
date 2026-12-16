@@ -87,70 +87,89 @@ export const batchGridPosts: BlogPost[] = [
   },
   {
     slug: 'does-nv-energy-buy-back-solar',
-    title: 'Does NV Energy Buy Back Solar Power? (2026 Net-Metering Rates)',
-    seoTitle: 'NV Energy Solar Buy Back & Net Metering Rates (2026)',
-    description: 'Yes — NV Energy credits excess rooftop solar at 75% of the retail rate under net metering, locked for 20 years. Here is exactly how the buyback works in Las Vegas.',
+    title: 'Does NV Energy Buy Back Solar Power? How the Credit Works',
+    seoTitle: 'NV Energy Solar Buy Back: How the Credit Works (2026)',
+    description: 'NV Energy solar buy back is a bill credit, not cash. Here is how the monthly credit works and what changes on January 1, 2027.',
+    seoDescription: 'NV Energy credits extra solar power, it does not pay cash. See how monthly net metering works, the 75% Tier 4 credit and the 2027 demand charge.',
     publishDate: '2026-05-22',
-    modifiedDate: '2026-10-23',
+    modifiedDate: '2026-12-16',
     tags: ['Nevada', 'Las Vegas', 'Net Metering'],
-    body: `<p><strong>Yes. NV Energy gives bill credits for excess solar power sent to the grid.</strong> New Nevada customers currently enter Tier 4, which credits exports at <strong>75% of the retail rate</strong>. The Public Utilities Commission of Nevada says customers keep that tier for 20 years at the original installation location.</p>
+    body: `<p><strong>Yes, as a bill credit, not cash.</strong> For rooftop systems of 25 kW or less on NV Energy's NMR-405 net metering rate, the power you send to the grid first offsets the power you draw in the same billing period. If you send more than you draw, the extra is credited at <strong>75% of the retail energy rate</strong> (Tier 4, the tier open to new customers). For a single-family home that is about <strong>8.3 cents per kWh</strong> under rates effective October 1, 2026. The credit rolls to your next bill.</p>
 
-<p><em>Last verified September 2, 2026 against the <a href="https://prod.puc.nv.gov/renewables/net-metering-in-nevada/" target="_blank" rel="noopener">Public Utilities Commission of Nevada net-metering page</a>.</em></p>
+<p><em>Checked December 14, 2026 against <a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/electric-schedules-south/NMR-405_South.pdf" target="_blank" rel="noopener">NV Energy Schedule NMR-405</a>, the <a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/electric-schedules-south/StatementofRates.pdf" target="_blank" rel="noopener">Statement of Rates</a> and the <a href="https://www.puc.nv.gov/utility-information/renewable-energy/net-metering-in-nevada/" target="_blank" rel="noopener">Public Utilities Commission of Nevada</a>.</em></p>
 
-<h2>How the buyback actually works</h2>
-<p>NV Energy doesn't cut you a check each month. Instead, every kilowatt-hour you export earns a bill credit valued at 75% of retail. When you draw power from the grid — overnight, on cloudy days, during peak summer evenings — those credits are applied against what you owe. The math nets out month to month:</p>
-<ul>
-<li><strong>Export more than you use in a billing period:</strong> the surplus credit rolls forward to future months.</li>
-<li><strong>Use more than you export:</strong> banked credits are drawn down before you pay cash.</li>
-<li><strong>Basic service charge:</strong> a fixed monthly connection fee still applies regardless of net usage.</li>
-</ul>
-<p>This is governed by <a href="/blog/nv-energy-rule-15-explained">NV Energy Rule 15</a>, the interconnection and net-metering tariff. NV Energy also publishes its current program information on its <a href="https://www.nvenergy.com/cleanenergy/solar" target="_blank" rel="noopener">Solar and Energy Storage page</a>.</p>
+<h2>How does the monthly net metering credit work?</h2>
+<ol>
+<li>Your panels power your home first.</li>
+<li>Anything left over goes to the grid and is measured by your meter.</li>
+<li>At the end of the billing period, NV Energy nets what you sent against what you drew.</li>
+<li>If you drew more, you pay for the difference at your normal rate.</li>
+<li>If you sent more, you get a credit for the net excess, and it rolls to the next bill.</li>
+</ol>
 
-<h2>The new NV Energy daily demand charge (starts January 1, 2027)</h2>
-<p>Starting January 1, 2027, southern Nevada residential bills include a <strong>daily demand charge</strong>. NV Energy looks at your highest 15-minute usage window each day, multiplies it by a per-kW rate, and adds the daily amounts up over the billing month. The PUCN draft order put the residential rate at about 18 cents per kW per day, so a home that peaks at 8 kW for 15 minutes would pay about $1.44 that day. NV Energy says the charge is pulled out of the existing usage charge rather than added on top, and per-kWh rates are scheduled to come down to offset it.</p>
-<p><strong>What it means for solar customers:</strong> net-metering credits cannot be used to pay the demand charge, and NV Energy estimates solar customers will see about a <strong>$12 a month</strong> increase. Your 75% export credit itself doesn't change. The demand charge is billed separately.</p>
-<p><strong>How to keep it low:</strong> stagger big loads so they don't run in the same 15 minutes (AC, oven, dryer, pool pump, EV charger), pre-cool the house earlier in the afternoon, and charge the EV overnight at a lower amperage. A home battery set to cover evening peaks can shave your daily peak too. That's one more reason batteries pencil better in Las Vegas now (<a href="/blog/tesla-powerwall-las-vegas">Powerwall cost in Las Vegas</a>).</p>
-<p><em>Sources: <a href="https://www.nvenergy.com/about-nvenergy/rates-regulatory/daily-demand" target="_blank" rel="noopener">NV Energy, Daily Demand</a>; <a href="https://www.reviewjournal.com/business/energy/still-confused-about-nv-energys-demand-charge-this-tool-may-help-3869770/" target="_blank" rel="noopener">Las Vegas Review-Journal, Aug. 26, 2026</a>.</em></p>
+<h2>What is the credit worth?</h2>
+<table>
+<thead><tr><th>Your monthly result</th><th>How it is treated</th></tr></thead>
+<tbody>
+<tr><td>Power you sent that matches power you drew that month</td><td>Offsets it kilowatt-hour for kilowatt-hour</td></tr>
+<tr><td>Extra beyond what you drew (net excess), Tier 4</td><td>Credited at 75% of the retail energy rate, about 8.3 cents per kWh for single-family homes (October 2026 rates)</td></tr>
+<tr><td>Basic service charge, government fees, Energy Efficiency Charge, Deferred Energy Adjustment</td><td>Excess credits cannot pay these</td></tr>
+</tbody>
+</table>
+<p>"Retail rate" here is the energy part of the rate as the PUCN defines it, not every line on your bill.</p>
 
-<h2>Why it's 75% and not 100%</h2>
-<p>Before 2016, Nevada paid the full retail rate. After the <a href="/blog/nevada-net-metering-controversy">2015 net-metering controversy</a> and the 2017 AB 405 reset, credits were set on a declining tiered schedule — 95% of retail for the earliest adopters, stepping down to 75% as capacity filled. New Las Vegas customers enroll at the current 75% tier. The credit is still well above the wholesale rate solar customers were briefly cut to in 2016.</p>
+<h2>Can I cash out solar credits or take them with me?</h2>
+<p>No. NV Energy's <a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/save-with-powershift/solar/Solar-FAQ.pdf" target="_blank" rel="noopener">solar FAQ</a> says credits cannot be turned into a payment and do not transfer if you stop service or move to another address. The tier itself stays with the location for 20 years.</p>
 
-<h2>The part most people miss: the 20-year tier lock</h2>
-<p>The PUCN states that Tier 4 customers keep the 75% credit tier for 20 years at the location where the system was installed. That does not mean every future bill will be identical. Retail rates, fixed charges, usage, and tariff details can still change. It means the export-credit percentage is protected unless Nevada law changes.</p>
+<h2>What is the NV Energy daily demand charge that starts January 1, 2027?</h2>
+<p>From January 1, 2027, Southern Nevada residential bills include daily demand. NV Energy takes your highest 15 minutes of use each day and adds those daily peaks up over the billing period. Its <a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/help/brochures/Daily-Demand-Fact-Sheet.pdf" target="_blank" rel="noopener">fact sheet</a> says a typical household will see about $0.49 a day, the basic service charge already went down on October 1, 2025, and the energy rate per kWh will go down when daily demand starts. It also says rooftop solar customers may see a modest bill increase.</p>
+<p>Two things follow for solar homes. The 75% share stays, but the cents per kWh follow the energy rate, so expect that number to move in January. And timing matters: running the oven, dryer, pool pump and EV charger in the same 15 minutes raises that day's peak. See NV Energy's <a href="https://www.nvenergy.com/about-nvenergy/rates-regulatory/daily-demand" target="_blank" rel="noopener">daily demand page</a> for the current price per kilowatt.</p>
 
-<h2>Net metering or a battery: which is better?</h2>
-<p>Net metering and battery storage solve different problems. Net metering gives value to surplus power sent to the grid. A <a href="/solar-battery-storage">home battery in Las Vegas</a> keeps more of that power at home for later use and can provide backup power when properly configured. The right choice depends on your hourly usage, rate plan, backup needs, and installed cost. Start with your last 12 months of NV Energy bills rather than a generic savings estimate.</p>
+<h2>Is a battery better than sending power to the grid?</h2>
+<p>They do different jobs. Net metering credits what you send out. A <a href="/solar-battery-storage">home battery</a> keeps some of it at home for later, and can run parts of the house in an outage if the system is designed for backup. A grid-tied system without backup shuts off when the grid is down. Compare both using your last 12 months of NV Energy bills.</p>
 
-<h2>Is there an NV Energy solar rebate?</h2>
-<p>No cash rebate. Net metering is a bill credit, not a rebate check, and the 30% federal tax credit ended December 31, 2025 for systems you buy. The incentives Nevada homeowners still get are covered in the <a href="/blog/nevada-solar-tax-credit-2025">Nevada solar incentives guide</a>, and the <a href="/blog/federal-solar-tax-credit-2026-claim">federal credit changes</a> are explained separately. If rising rates are why you are looking, see <a href="/beat-the-rate-hike">how to beat Nevada's rate hikes with solar</a>.</p>
+<h2>What if I have an older net metering rate?</h2>
+<p>NV Energy says customers on NMR-G and NMR-A can move to NMR-405 but cannot switch back. Check your bill for your rate class before changing anything.</p>
 
 <h2>Official sources</h2>
 <ul>
-<li><a href="https://prod.puc.nv.gov/renewables/net-metering-in-nevada/" target="_blank" rel="noopener">Public Utilities Commission of Nevada: Net Metering in Nevada</a></li>
-<li><a href="https://www.nvenergy.com/cleanenergy/solar" target="_blank" rel="noopener">NV Energy: Solar and Energy Storage</a></li>
+<li><a href="https://www.puc.nv.gov/utility-information/renewable-energy/net-metering-in-nevada/" target="_blank" rel="noopener">PUCN: Net Metering in Nevada</a></li>
+<li><a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/electric-schedules-south/NMR-405_South.pdf" target="_blank" rel="noopener">NV Energy Schedule NMR-405</a></li>
+<li><a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/electric-schedules-south/StatementofRates.pdf" target="_blank" rel="noopener">NV Energy Statement of Rates (October 1, 2026)</a></li>
+<li><a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/save-with-powershift/solar/Solar-FAQ.pdf" target="_blank" rel="noopener">NV Energy Solar FAQ</a></li>
+<li><a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/help/brochures/Daily-Demand-Fact-Sheet.pdf" target="_blank" rel="noopener">NV Energy Daily Demand fact sheet (June 2026)</a></li>
 </ul>
-<p>Go deeper: the <a href="/blog/nv-energy-net-metering-deep-dive">full NV Energy net metering deep dive</a>, the <a href="/blog/nevada-net-metering-controversy">history of Nevada net metering</a>, and whether a <a href="/blog/tesla-powerwall-las-vegas">Tesla Powerwall in Las Vegas</a> beats exporting.</p>
+<p>Next: <a href="/solar-las-vegas">solar panels in Las Vegas</a>, the <a href="/blog/nv-energy-net-metering-deep-dive">full net metering deep dive</a> and the <a href="/blog/nevada-net-metering-controversy">history of Nevada net metering</a>.</p>
+<p>Want to know what this means for your own bill? Send Daniel your last 12 months of NV Energy bills and he'll run the math with the assumptions shown. Call <a href="tel:+17029416894">(702) 941-6894</a>.</p>
 `,
     faqs: [
       {
-        question: 'Does NV Energy buy back solar power?',
-        answer: 'Yes. NV Energy credits excess rooftop solar exported to the grid at 75% of the retail electricity rate for new net-metering customers, locked for 20 years from your interconnection date. The credits are applied to your bill to offset the power you draw from the grid at night and during low-production periods, rather than paid out as cash.',
+        question: "Does NV Energy buy back solar power?",
+        answer: "Not for cash. On the NMR-405 net metering rate, what you send to the grid offsets what you draw in the same billing period. If you send more than you draw, NV Energy gives a bill credit for the extra. It cannot be cashed out.",
       },
       {
-        question: 'How much does NV Energy pay for excess solar in 2026?',
-        answer: 'New net-metering customers currently enter Tier 4 and receive bill credits at 75% of the retail rate for exported electricity. The exact dollar value depends on the applicable NV Energy retail rate. The Public Utilities Commission of Nevada says Tier 4 customers keep that credit tier for 20 years at the original installation location.',
+        question: "How much does NV Energy credit for extra solar power?",
+        answer: "For new customers (Tier 4), the monthly net excess is credited at 75% of the retail energy rate. NV Energy's rates effective October 1, 2026 list that as about 8.3 cents per kWh for a single-family home. The cents move when rates move.",
       },
       {
-        question: 'Does NV Energy offer a rebate for solar panels?',
-        answer: 'Net metering is not a rebate. NV Energy does not send you a check for your panels; it gives you bill credits for the solar you export. The 30% federal tax credit also ended December 31, 2025 for systems you buy. What Nevada homeowners still get is the property-tax exemption, the sales-tax exemption on qualifying equipment and 20 years of locked net-metering credits..',
+        question: "How long does the 75% net metering rate last?",
+        answer: "The Public Utilities Commission of Nevada says customers keep their tier for 20 years at the location where the system was first installed, and that the Tier 4 rate stays at 75% unless the Legislature changes it.",
       },
       {
-        question: 'Does the power company pay you for solar in Nevada?',
-        answer: 'Not in cash. NV Energy credits each exported kWh at 75% of the retail rate, and those credits reduce what you owe for power you pull from the grid at night. You are paid in a lower bill, not a payout.',
+        question: "Is there an NV Energy solar rebate?",
+        answer: "Net metering is a bill credit, not a rebate. NV Energy does not pay you for buying panels through net metering.",
       },
       {
-        question: 'Should I add a battery instead of exporting to NV Energy?',
-        answer: 'It depends. Exported power currently receives a 75% retail-rate credit, while a battery can keep surplus solar available for later use and provide backup power when properly configured. Compare your hourly usage, rate plan, backup priorities, installed cost, and battery warranty before deciding.',
+        question: "Do solar credits pay the whole NV Energy bill?",
+        answer: "No. Excess energy credits cannot reduce the basic service charge or government fees, and NV Energy says they also cannot reduce the Energy Efficiency Charge or the Deferred Energy Adjustment.",
+      },
+      {
+        question: "How big can a solar system be under net metering?",
+        answer: "Rooftop systems of 25 kW or less fall under NMR-405. By law a net metering system cannot be designed to produce more than 100% of your yearly requirement, which NV Energy checks against your past usage.",
+      },
+      {
+        question: "What changes for NV Energy solar customers on January 1, 2027?",
+        answer: "Southern Nevada residential bills add daily demand, based on your highest 15-minute use each day. NV Energy says a typical household will see about $0.49 a day, the energy rate per kWh will go down, and rooftop solar customers may see a modest bill increase.",
       },
     ],
   },
