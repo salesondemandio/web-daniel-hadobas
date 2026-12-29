@@ -89,10 +89,10 @@ export const batchGridPosts: BlogPost[] = [
     slug: 'does-nv-energy-buy-back-solar',
     title: 'Does NV Energy Buy Back Solar Power? How the Credit Works',
     seoTitle: 'NV Energy Solar Buy Back: How the Credit Works (2026)',
-    description: 'NV Energy solar buy back is a bill credit, not cash. Here is how the monthly credit works and what changes on January 1, 2027.',
-    seoDescription: 'NV Energy credits extra solar power, it does not pay cash. See how monthly net metering works, the 75% Tier 4 credit and the 2027 demand charge.',
+    description: 'NV Energy solar buy back is a bill credit, not cash. Here is how the monthly credit works and where the daily demand charge stands.',
+    seoDescription: 'NV Energy credits extra solar power, it does not pay cash. See how monthly net metering works, the 75% Tier 4 credit and the demand charge delay.',
     publishDate: '2026-05-22',
-    modifiedDate: '2026-12-16',
+    modifiedDate: '2026-12-29',
     tags: ['Nevada', 'Las Vegas', 'Net Metering'],
     body: `<p><strong>Yes, as a bill credit, not cash.</strong> For rooftop systems of 25 kW or less on NV Energy's NMR-405 net metering rate, the power you send to the grid first offsets the power you draw in the same billing period. If you send more than you draw, the extra is credited at <strong>75% of the retail energy rate</strong> (Tier 4, the tier open to new customers). For a single-family home that is about <strong>8.3 cents per kWh</strong> under rates effective October 1, 2026. The credit rolls to your next bill.</p>
 
@@ -121,9 +121,9 @@ export const batchGridPosts: BlogPost[] = [
 <h2>Can I cash out solar credits or take them with me?</h2>
 <p>No. NV Energy's <a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/save-with-powershift/solar/Solar-FAQ.pdf" target="_blank" rel="noopener">solar FAQ</a> says credits cannot be turned into a payment and do not transfer if you stop service or move to another address. The tier itself stays with the location for 20 years.</p>
 
-<h2>What is the NV Energy daily demand charge that starts January 1, 2027?</h2>
-<p>From January 1, 2027, Southern Nevada residential bills include daily demand. NV Energy takes your highest 15 minutes of use each day and adds those daily peaks up over the billing period. Its <a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/help/brochures/Daily-Demand-Fact-Sheet.pdf" target="_blank" rel="noopener">fact sheet</a> says a typical household will see about $0.49 a day, the basic service charge already went down on October 1, 2025, and the energy rate per kWh will go down when daily demand starts. It also says rooftop solar customers may see a modest bill increase.</p>
-<p>Two things follow for solar homes. The 75% share stays, but the cents per kWh follow the energy rate, so expect that number to move in January. And timing matters: running the oven, dryer, pool pump and EV charger in the same 15 minutes raises that day's peak. See NV Energy's <a href="https://www.nvenergy.com/about-nvenergy/rates-regulatory/daily-demand" target="_blank" rel="noopener">daily demand page</a> for the current price per kilowatt.</p>
+<h2>Is NV Energy's daily demand charge still coming?</h2>
+<p>Not on January 1, 2027. On December 29, 2026 the Public Utilities Commission of Nevada voted to hold the daily demand charge for Southern Nevada homes until NV Energy's next general rate case, <a href="https://www.ktnv.com/news/nevada-regulators-vote-to-delay-nv-energys-daily-demand-charge" target="_blank" rel="noopener">which is expected to take effect toward the end of 2028</a>. The charge could come back as part of that rate case.</p>
+<p>The charge would be based on your highest 15 minutes of use each day. The 75% net metering share is a separate rule and stays the same. The cents per kWh can still change when rates change, so check NV Energy's current <a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/electric-schedules-south/StatementofRates.pdf" target="_blank" rel="noopener">Statement of Rates</a>.</p>
 
 <h2>Is a battery better than sending power to the grid?</h2>
 <p>They do different jobs. Net metering credits what you send out. A <a href="/solar-battery-storage">home battery</a> keeps some of it at home for later, and can run parts of the house in an outage if the system is designed for backup. A grid-tied system without backup shuts off when the grid is down. Compare both using your last 12 months of NV Energy bills.</p>
@@ -131,13 +131,13 @@ export const batchGridPosts: BlogPost[] = [
 <h2>What if I have an older net metering rate?</h2>
 <p>NV Energy says customers on NMR-G and NMR-A can move to NMR-405 but cannot switch back. Check your bill for your rate class before changing anything.</p>
 
-<h2>Official sources</h2>
+<h2>Sources</h2>
 <ul>
 <li><a href="https://www.puc.nv.gov/utility-information/renewable-energy/net-metering-in-nevada/" target="_blank" rel="noopener">PUCN: Net Metering in Nevada</a></li>
 <li><a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/electric-schedules-south/NMR-405_South.pdf" target="_blank" rel="noopener">NV Energy Schedule NMR-405</a></li>
 <li><a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/electric-schedules-south/StatementofRates.pdf" target="_blank" rel="noopener">NV Energy Statement of Rates (October 1, 2026)</a></li>
 <li><a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/save-with-powershift/solar/Solar-FAQ.pdf" target="_blank" rel="noopener">NV Energy Solar FAQ</a></li>
-<li><a href="https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/help/brochures/Daily-Demand-Fact-Sheet.pdf" target="_blank" rel="noopener">NV Energy Daily Demand fact sheet (June 2026)</a></li>
+<li><a href="https://www.ktnv.com/news/nevada-regulators-vote-to-delay-nv-energys-daily-demand-charge" target="_blank" rel="noopener">KTNV: Nevada regulators vote to delay NV Energy's daily demand charge (December 29, 2026)</a></li>
 </ul>
 <p>Next: <a href="/solar-las-vegas">solar panels in Las Vegas</a>, the <a href="/blog/nv-energy-net-metering-deep-dive">full net metering deep dive</a> and the <a href="/blog/nevada-net-metering-controversy">history of Nevada net metering</a>.</p>
 <p>Want to know what this means for your own bill? Send Daniel your last 12 months of NV Energy bills and he'll run the math with the assumptions shown. Call <a href="tel:+17029416894">(702) 941-6894</a>.</p>
@@ -168,8 +168,8 @@ export const batchGridPosts: BlogPost[] = [
         answer: "Rooftop systems of 25 kW or less fall under NMR-405. By law a net metering system cannot be designed to produce more than 100% of your yearly requirement, which NV Energy checks against your past usage.",
       },
       {
-        question: "What changes for NV Energy solar customers on January 1, 2027?",
-        answer: "Southern Nevada residential bills add daily demand, based on your highest 15-minute use each day. NV Energy says a typical household will see about $0.49 a day, the energy rate per kWh will go down, and rooftop solar customers may see a modest bill increase.",
+        question: "Has NV Energy's daily demand charge started?",
+        answer: "No. On December 29, 2026 the Public Utilities Commission of Nevada voted to hold it until NV Energy's next general rate case, which is expected to take effect toward the end of 2028.",
       },
     ],
   },
